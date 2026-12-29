@@ -1,6 +1,6 @@
 # OpenNGP 深度技术白皮书：如何系统性碾压 `D-Muon`，以及 GRPO 权重空间加速引擎与 `Loop Transformer` 适配指南
 
-> 本文档对应 OpenNGP 开源代码包 [`ngp/`](../ngp/)，聚焦**架构无关、泛化能力最强的通用优化器与 GRPO 权重空间引擎**背后的数学原理、工程实现与跨领域实战调参指南。所有代码均采用 **[MITNC-1.0](../LICENSE)** 许可协议。
+> 本文档对应 OpenNGP 开源代码包 [`ngp/`](../ngp/)，聚焦**架构无关、泛化能力最强的通用优化器与 GRPO 权重空间引擎**背后的数学原理、工程实现与跨领域实战调参指南。主 [`README.md`](../README.md) 汇总核心加速结论与精简实证，全部未删减消融大表归档于 [`FULL_BENCHMARK_APPENDIX.md`](FULL_BENCHMARK_APPENDIX.md)。所有代码均采用 **[MITNC-1.0](../LICENSE)** 许可协议。
 
 ---
 
