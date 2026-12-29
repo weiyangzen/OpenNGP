@@ -1,0 +1,23 @@
+[project]
+name = "openngp"
+version = "2.2.0"
+description = "OpenNGP：通用几何感知元优化器与 GRPO 权重空间加速引擎（Polar Express-5 + NorMuon + Cautious-AdEMAMix + 零视界 SDR 元变速箱 + 零显存 GRPO-Extrap / 切空间 Delta W-Zoo）"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4.0",
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["ngp*"]
